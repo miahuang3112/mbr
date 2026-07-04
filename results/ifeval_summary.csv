@@ -1,0 +1,5 @@
+method,strict_prompt,strict_instruction,loose_prompt,loose_instruction
+similarity_response,0.6,0.625,0.6,0.75
+similarity_thinking,0.4,0.5,0.4,0.625
+utility_response,0.6,0.5,0.6,0.625
+utility_thinking,0.6,0.5,0.6,0.625
